@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        cats      1.000     0.960     0.980        25
+        dogs      0.962     1.000     0.980        25
+
+    accuracy                          0.980        50
+   macro avg      0.981     0.980     0.980        50
+weighted avg      0.981     0.980     0.980        50
